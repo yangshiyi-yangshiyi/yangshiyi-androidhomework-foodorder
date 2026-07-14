@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🤖 AI 点餐助手"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/et_ai_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="例如：推荐2个不辣的招牌菜"
+        android:minHeight="48dp"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btn_ai_send"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="🚀 发送给 AI"
+        android:backgroundTint="#9C27B0"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp" />
+
+    <ProgressBar
+        android:id="@+id/progress_ai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_ai_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btn_ai_add_cart"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="🛒 一键加入购物车"
+        android:backgroundTint="#FF6F00"
+        android:textColor="#FFFFFF"
+        android:visibility="gone"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

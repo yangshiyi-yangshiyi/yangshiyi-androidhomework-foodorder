@@ -1,0 +1,19 @@
+[
+  {"id": 1, "name": "剁椒鱼头", "price": 58.0, "flavor": "🌶️ 特辣", "category": "招牌辣菜", "imageUrl": ""},
+  {"id": 2, "name": "毛血旺", "price": 48.0, "flavor": "🌶️ 麻辣", "category": "招牌辣菜", "imageUrl": ""},
+  {"id": 3, "name": "辣子鸡", "price": 45.0, "flavor": "🌶️ 香辣", "category": "招牌辣菜", "imageUrl": ""},
+  {"id": 4, "name": "水煮肉片", "price": 42.0, "flavor": "🌶️ 麻辣", "category": "招牌辣菜", "imageUrl": ""},
+  {"id": 5, "name": "农家小炒肉", "price": 38.0, "flavor": "🌶️ 微辣", "category": "家常小炒", "imageUrl": ""},
+  {"id": 6, "name": "香干炒肉", "price": 32.0, "flavor": "🧂 咸香", "category": "家常小炒", "imageUrl": ""},
+  {"id": 7, "name": "酸辣鸡杂", "price": 35.0, "flavor": "🌶️ 酸辣", "category": "家常小炒", "imageUrl": ""},
+  {"id": 8, "name": "手撕包菜", "price": 18.0, "flavor": "🌶️ 微辣", "category": "家常小炒", "imageUrl": ""},
+  {"id": 9, "name": "夫妻肺片", "price": 28.0, "flavor": "🌶️ 红油", "category": "凉菜卤味", "imageUrl": ""},
+  {"id": 10, "name": "皮蛋豆腐", "price": 15.0, "flavor": "🧂 清爽", "category": "凉菜卤味", "imageUrl": ""},
+  {"id": 11, "name": "卤牛肉", "price": 36.0, "flavor": "🧂 咸香", "category": "凉菜卤味", "imageUrl": ""},
+  {"id": 12, "name": "酱油炒饭", "price": 12.0, "flavor": "🧂 咸香", "category": "主食碳水", "imageUrl": ""},
+  {"id": 13, "name": "酸辣粉", "price": 16.0, "flavor": "🌶️ 酸辣", "category": "主食碳水", "imageUrl": ""},
+  {"id": 14, "name": "葱油拌面", "price": 14.0, "flavor": "🧂 葱香", "category": "主食碳水", "imageUrl": ""},
+  {"id": 15, "name": "冰镇酸梅汤", "price": 10.0, "flavor": "🍹 酸甜", "category": "解腻饮品", "imageUrl": ""},
+  {"id": 16, "name": "绿豆沙", "price": 8.0, "flavor": "🍹 清甜", "category": "解腻饮品", "imageUrl": ""},
+  {"id": 17, "name": "红糖糍粑", "price": 22.0, "flavor": "🍬 甜糯", "category": "凉菜卤味", "imageUrl": ""}
+]
